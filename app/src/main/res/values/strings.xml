@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hunar Nama</string>
+    <string name="app_name_urdu">ہنر نامہ</string>
+    <string name="tagline">Har hunar ki qadr</string>
+    <string name="tagline_urdu">ہر ہنر کی قدر</string>
+</resources>

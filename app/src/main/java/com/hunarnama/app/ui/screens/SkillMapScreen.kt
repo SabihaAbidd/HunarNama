@@ -28,7 +28,9 @@ import com.hunarnama.app.ui.theme.HunarNamaColors
 fun SkillMapScreen(
     viewModel: MainViewModel,
     onWorkerClick: (String) -> Unit,
-    onMatchFound: () -> Unit
+    onMatchFound: () -> Unit,
+    onOpenDemand: () -> Unit = {},
+    onOpenWakeelLog: () -> Unit = {}
 ) {
     val workers by viewModel.workers.collectAsState()
     val demands by viewModel.demands.collectAsState()
@@ -75,8 +77,16 @@ fun SkillMapScreen(
                         Text("Wakeel thinking...", color = HunarNamaColors.KitabCream.copy(alpha = 0.7f), fontSize = 11.sp)
                     }
                 } else {
-                    IconButton(onClick = { viewModel.runMohallAnalysis() }) {
-                        Icon(Icons.Outlined.Refresh, "Refresh", tint = HunarNamaColors.KitabCream)
+                    Row {
+                        IconButton(onClick = onOpenDemand) {
+                            Icon(Icons.Outlined.AddCircleOutline, "Post a demand", tint = HunarNamaColors.KitabCream)
+                        }
+                        IconButton(onClick = onOpenWakeelLog) {
+                            Icon(Icons.Outlined.AutoAwesome, "Wakeel log", tint = HunarNamaColors.KitabCream)
+                        }
+                        IconButton(onClick = { viewModel.runMohallAnalysis() }) {
+                            Icon(Icons.Outlined.Refresh, "Refresh", tint = HunarNamaColors.KitabCream)
+                        }
                     }
                 }
             }

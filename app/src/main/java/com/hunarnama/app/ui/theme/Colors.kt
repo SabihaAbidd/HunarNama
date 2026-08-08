@@ -21,6 +21,11 @@ object HunarNamaColors {
     val KitabCream        = Color(0xFFFAF6EF)
     val KitabCreamDark    = Color(0xFFF0E8D8)
 
+    // Onboarding — fresh lime, the energy of a new beginning
+    val OnboardingLime      = Color(0xFFD7F24C)
+    val OnboardingLimeDark  = Color(0xFFC3DE3E)
+    val OnboardingLimeLight = Color(0xFFF0F6D9)
+
     // Semantic — match/success
     val GrowthGreen       = Color(0xFF2C6E49)
     val GrowthGreenLight  = Color(0xFFE8F5EE)
